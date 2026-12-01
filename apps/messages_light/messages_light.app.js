@@ -269,6 +269,7 @@ let showCall = function(msg)
   }
   g.clearRect(Bangle.appRect);
   layout.render();
+  msg.body=msg.title;
   PrintMessageStrings(msg);
   Bangle.setLCDPower(1);
   DrawLock();
